@@ -228,3 +228,4 @@ MIT License
 - [OpenAI Agents SDK Documentation](https://openai.github.io/openai-agents-python/)
 - [Google Gemini API Docs](https://ai.google.dev/gemini-api/docs)
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
+ https://github.com/user-attachments/assets/3d675985-bae0-40f9-9bf8-0dac434d8078
