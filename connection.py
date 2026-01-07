@@ -62,7 +62,9 @@ def create_agent(api_key=None, model=None, name="Gemini Assistant", instructions
 def run_agent(agent, config, prompt):
     """Run agent with a prompt and get response (synchronous)"""
     try:
-        result = Runner.run_sync(agent, prompt, config=config)
+        # Create a runner instance without arguments and then run the agent
+        runner = Runner()
+        result = runner.run_sync(agent, prompt, run_config=config)
         return result.final_output
     except Exception as e:
         return f"Error: {str(e)}"
@@ -71,7 +73,8 @@ def run_agent(agent, config, prompt):
 async def run_agent_async(agent, config, prompt):
     """Run agent with a prompt and get response (asynchronous)"""
     try:
-        result = await Runner.run(agent, prompt, config=config)
+        runner = Runner()
+        result = await runner.run(agent, prompt, run_config=config)
         return result.final_output
     except Exception as e:
         return f"Error: {str(e)}"
